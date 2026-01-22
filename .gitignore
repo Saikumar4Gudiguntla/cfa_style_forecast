@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+.venv/
+
+# Data files (do NOT upload raw datasets)
+data/
+*.csv
+
+# Outputs (optional: keep summaries but ignore large files)
+outputs/*.csv
+
+# macOS
+.DS_Store
+

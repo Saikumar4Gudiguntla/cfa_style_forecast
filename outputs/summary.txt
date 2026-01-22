@@ -1,0 +1,7 @@
+CFA-style Forecast: Wastewater percentile -> Next-week hospital admissions
+Joined rows: 3429
+Test rows: 707
+MAE: 41.90
+Outputs:
+ - outputs/forecast_results.csv
+ - outputs/summary.txt
